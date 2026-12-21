@@ -233,13 +233,11 @@ Meet the mentors guiding participants through **Winter Bootcamp — Season II**.
   <tr>
     <td align="center" width="33%">
       <img src="https://github.com/TEJASWI-RAJ0210.png" width="110" height="110" alt="Mentor 1 GitHub avatar" /><br />
-      <b>Tejaswi Raj</b><br />
-      <a href="https://github.com/TEJASWI-RAJ0210">@TEJASWI-RAJ0210</a>
+      <a href="https://github.com/TEJASWI-RAJ0210">Tejaswi Raj</a>
     </td>
     <td align="center" width="33%">
       <img src="https://github.com/soxamz.png" width="110" height="110" alt="Mentor 2 GitHub avatar" /><br />
-      <b>Sohom Mondal</b><br />
-      <a href="https://github.com/soxamz">@soxamz</a>
+      <a href="https://github.com/soxamz">Sohom Mondal</a>
     </td>
      </tr>
 </table>
