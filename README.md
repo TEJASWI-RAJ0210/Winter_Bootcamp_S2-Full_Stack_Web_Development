@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="assets/winter-bootcamp-season-ii.webp" alt="Winter Bootcamp Season II — Konnexion, KIIT" width="100%" />
+<img src="assets/winter-bootcamp-season-ii.webp" alt="Winter Bootcamp Season II — Konnexion, KIIT" width="50%" />
 
 # ❄️ Winter Bootcamp — Season II
+
 ### Full Stack Web Development
 
 **Learn. Build. Innovate.**
@@ -25,14 +26,14 @@ Participants will explore frontend development, React, UI/UX principles, backend
 
 ### At a glance
 
-| | |
-|---|---|
-| **Duration** | 10 days |
-| **Session length** | 90 minutes per day |
-| **Total guided learning** | 15 hours |
-| **Level** | Beginner to advanced foundations |
-| **Organiser** | Konnexion — The IT & Web Society, KIIT University |
-| **Format** | Concept learning, live coding, guided practice, and projects |
+|                           |                                                              |
+| ------------------------- | ------------------------------------------------------------ |
+| **Duration**              | 10 days                                                      |
+| **Session length**        | 90 minutes per day                                           |
+| **Total guided learning** | 15 hours                                                     |
+| **Level**                 | Beginner to advanced foundations                             |
+| **Organiser**             | Konnexion — The IT & Web Society, KIIT University            |
+| **Format**                | Concept learning, live coding, guided practice, and projects |
 
 ## Learning Objectives
 
@@ -118,18 +119,18 @@ The bootcamp is organised into five learning modules.
 
 ## 10-Day Roadmap
 
-| Day | Focus | Topics & hands-on outcome |
-|:---:|---|---|
-| **1** | Bootcamp roadmap, HTML & CSS | Understand how the web works; build a styled personal profile page. |
-| **2** | Catch-up: HTML, CSS & JavaScript basics | Cover pending topics and practise variables, conditionals, loops, functions, arrays, and objects. |
-| **3** | Advanced JavaScript | Learn DOM, events, ES6+, array methods, promises, `async/await`, and `fetch`; start an independent To-Do app with data fetching. |
-| **4** | React.js — Part 1 | Vite, JSX, components, props, `useState`, and lists; build a component-based product list. |
-| **5** | React.js — Part 2 | `useEffect`, API data, controlled forms, React Router, and an introduction to Context; build a multi-page React app. |
-| **6** | UI/UX | Explore layout, colour, typography, usability, and Figma; create a wireframe and restyle a React page. |
-| **7** | React recap & backend introduction | Consolidate React concepts and learn the client-server model, REST, and HTTP methods; make a first API call. |
-| **8** | Node.js & Express | Learn routes, middleware, CRUD, API testing, and CORS; build a working REST API with in-memory data. |
-| **9** | PostgreSQL | Work with tables, keys, SQL queries, and joins; connect the API to a PostgreSQL database. |
-| **10** | Next.js & full-stack overview | Explore App Router, server/client components, data fetching, and the full-stack workflow; plan the capstone. |
+|  Day   | Focus                                   | Topics & hands-on outcome                                                                                                        |
+| :----: | --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| **1**  | Bootcamp roadmap, HTML & CSS            | Understand how the web works; build a styled personal profile page.                                                              |
+| **2**  | Catch-up: HTML, CSS & JavaScript basics | Cover pending topics and practise variables, conditionals, loops, functions, arrays, and objects.                                |
+| **3**  | Advanced JavaScript                     | Learn DOM, events, ES6+, array methods, promises, `async/await`, and `fetch`; start an independent To-Do app with data fetching. |
+| **4**  | React.js — Part 1                       | Vite, JSX, components, props, `useState`, and lists; build a component-based product list.                                       |
+| **5**  | React.js — Part 2                       | `useEffect`, API data, controlled forms, React Router, and an introduction to Context; build a multi-page React app.             |
+| **6**  | UI/UX                                   | Explore layout, colour, typography, usability, and Figma; create a wireframe and restyle a React page.                           |
+| **7**  | React recap & backend introduction      | Consolidate React concepts and learn the client-server model, REST, and HTTP methods; make a first API call.                     |
+| **8**  | Node.js & Express                       | Learn routes, middleware, CRUD, API testing, and CORS; build a working REST API with in-memory data.                             |
+| **9**  | PostgreSQL                              | Work with tables, keys, SQL queries, and joins; connect the API to a PostgreSQL database.                                        |
+| **10** | Next.js & full-stack overview           | Explore App Router, server/client components, data fetching, and the full-stack workflow; plan the capstone.                     |
 
 > **A note on the schedule:** Day 2 is a flexible catch-up day. Its pace depends on the topics the group needs to revisit. Day 3 includes an independent project that participants are expected to submit on GitHub before Day 4.
 
@@ -148,15 +149,15 @@ The bootcamp emphasises learning by building:
 
 ### Typical 90-minute session
 
-| Time | Activity |
-|---:|---|
-| 10 min | Recap and quick questions |
-| 35 min | Concept teaching with live coding |
-| 30 min | Guided hands-on practice |
-| 10 min | Doubt clearing |
-| 5 min | Practice task and next-day preview |
+|   Time | Activity                           |
+| -----: | ---------------------------------- |
+| 10 min | Recap and quick questions          |
+| 35 min | Concept teaching with live coding  |
+| 30 min | Guided hands-on practice           |
+| 10 min | Doubt clearing                     |
+|  5 min | Practice task and next-day preview |
 
-*Day 1 begins with the bootcamp roadmap instead of a recap. Day 2 follows a flexible catch-up format.*
+_Day 1 begins with the bootcamp roadmap instead of a recap. Day 2 follows a flexible catch-up format._
 
 ## Capstone Project
 
@@ -179,15 +180,15 @@ Suggested project ideas:
 
 ### Evaluation criteria
 
-| Criteria | Weightage |
-|---|:---:|
-| Functionality | 30% |
-| Code quality and structure | 20% |
-| UI/UX design | 20% |
-| Database design | 15% |
-| Presentation or demo | 15% |
+| Criteria                   | Weightage |
+| -------------------------- | :-------: |
+| Functionality              |    30%    |
+| Code quality and structure |    20%    |
+| UI/UX design               |    20%    |
+| Database design            |    15%    |
+| Presentation or demo       |    15%    |
 
-##  Getting Started
+## Getting Started
 
 Participants should prepare their development environment before the bootcamp.
 
@@ -223,11 +224,9 @@ By the end of the programme, each participant is expected to have:
 
 ---
 
-##  Mentors
+## Mentors
 
 Meet the mentors guiding participants through **Winter Bootcamp — Season II**.
-
-> **For the organisers:** Replace the placeholders below with each mentor's name and GitHub username. The profile image is loaded automatically from GitHub using the username.
 
 <table>
   <tr>
@@ -239,6 +238,9 @@ Meet the mentors guiding participants through **Winter Bootcamp — Season II**.
       <img src="https://github.com/soxamz.png" width="110" height="110" alt="Mentor 2 GitHub avatar" /><br />
       <a href="https://github.com/soxamz">Sohom Mondal</a>
     </td>
+        <td align="center" width="33%">
+   Aneesha Goswami
+    </td>
      </tr>
 </table>
 
@@ -247,8 +249,9 @@ Meet the mentors guiding participants through **Winter Bootcamp — Season II**.
 <div align="center">
 
 ### Organised with by Konnexion
+
 **The IT & Web Society of KIIT University**
 
-*Learn. Build. Innovate.*
+_Learn. Build. Innovate._
 
 </div>
