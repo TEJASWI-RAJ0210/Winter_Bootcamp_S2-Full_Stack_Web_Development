@@ -29,8 +29,8 @@ Participants will explore frontend development, React, UI/UX principles, backend
 |                           |                                                              |
 | ------------------------- | ------------------------------------------------------------ |
 | **Duration**              | 10 days                                                      |
-| **Session length**        | 90 minutes per day                                           |
-| **Total guided learning** | 15 hours                                                     |
+| **Session length**        | 120 minutes per day                                           |
+| **Total guided learning** | 20 hours                                                     |
 | **Level**                 | Beginner to advanced foundations                             |
 | **Organiser**             | Konnexion — The IT & Web Society, KIIT University            |
 | **Format**                | Concept learning, live coding, guided practice, and projects |
@@ -132,8 +132,6 @@ The bootcamp is organised into five learning modules.
 | **9**  | PostgreSQL                              | Work with tables, keys, SQL queries, and joins; connect the API to a PostgreSQL database.                                        |
 | **10** | Next.js & full-stack overview           | Explore App Router, server/client components, data fetching, and the full-stack workflow; plan the capstone.                     |
 
-> **A note on the schedule:** Day 2 is a flexible catch-up day. Its pace depends on the topics the group needs to revisit. Day 3 includes an independent project that participants are expected to submit on GitHub before Day 4.
-
 ## Learning Approach
 
 The bootcamp emphasises learning by building:
@@ -146,18 +144,6 @@ The bootcamp emphasises learning by building:
 - **GitHub habit:** participants push their daily work to their own repositories.
 - **Doubt support:** a shared WhatsApp or Discord channel can be used for questions and announcements.
 - **Starter templates:** provided starter code helps participants focus on understanding and building.
-
-### Typical 90-minute session
-
-|   Time | Activity                           |
-| -----: | ---------------------------------- |
-| 10 min | Recap and quick questions          |
-| 35 min | Concept teaching with live coding  |
-| 30 min | Guided hands-on practice           |
-| 10 min | Doubt clearing                     |
-|  5 min | Practice task and next-day preview |
-
-_Day 1 begins with the bootcamp roadmap instead of a recap. Day 2 follows a flexible catch-up format._
 
 ## Capstone Project
 
@@ -177,16 +163,6 @@ Suggested project ideas:
 - **PostgreSQL database** with at least **2 related tables**.
 - Clean and consistent UI following the UI/UX principles covered during the bootcamp.
 - A **GitHub repository** containing the project and a README.
-
-### Evaluation criteria
-
-| Criteria                   | Weightage |
-| -------------------------- | :-------: |
-| Functionality              |    30%    |
-| Code quality and structure |    20%    |
-| UI/UX design               |    20%    |
-| Database design            |    15%    |
-| Presentation or demo       |    15%    |
 
 ## Getting Started
 
