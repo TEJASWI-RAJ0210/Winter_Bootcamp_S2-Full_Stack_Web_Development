@@ -1,0 +1,194 @@
+/* ---------- 1. Colors (CSS variables) ---------- */
+.app {
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --text: #1b2a41;
+  --muted: #5b6b80;
+  --accent: #0f8b8d;
+  --accent-text: #ffffff;
+  --line: #d9e0e8;
+  --danger: #c0392b;
+}
+
+/* React 'dark' class lagata hai, tab yeh colors lagte hain */
+.app.dark {
+  --bg: #0e1621;
+  --surface: #172334;
+  --text: #e8eef5;
+  --muted: #9fb0c3;
+  --accent: #f2a541;
+  --accent-text: #1b2a41;
+  --line: #2a3b52;
+  --danger: #ff7b6b;
+}
+
+/* ---------- 2. Basic ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.app {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.2s, color 0.2s;
+}
+
+/* ---------- 3. Layout ---------- */
+.site-header,
+main,
+.site-footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.block {
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin: 0 0 6px;
+}
+
+.lead {
+  margin: 0 0 16px;
+  color: var(--muted);
+}
+
+/* ---------- 4. Form aur buttons ---------- */
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+input[type='text'] {
+  flex: 1;
+  min-width: 180px;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.btn {
+  padding: 10px 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--accent-text);
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.88;
+}
+
+.btn-ghost {
+  color: var(--text);
+  background: transparent;
+  border-color: var(--line);
+}
+
+.btn-round {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  font-size: 1.4rem;
+  border-radius: 50%;
+}
+
+.btn:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---------- 5. Counter aur tasks ---------- */
+.count {
+  min-width: 70px;
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+.tasks {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+}
+
+.tasks li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.delete-btn {
+  padding: 4px 10px;
+  font-size: 0.9rem;
+  color: var(--danger);
+  background: transparent;
+  border: 1px solid var(--danger);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.message {
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+/* ---------- 6. Footer aur mobile ---------- */
+.site-footer {
+  padding-top: 20px;
+  padding-bottom: 40px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+}
